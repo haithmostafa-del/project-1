@@ -2,8 +2,8 @@ const CACHE_NAME = 'calc-v1';
 const ASSETS = [
   '/',
   '/index.html',
-  '/calculater.css',
-  '/calculater.js',
+  '/calculator.css',
+  '/calculator.js',
   '/manifest.json'
 ];
 
