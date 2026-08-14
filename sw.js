@@ -1,10 +1,9 @@
-const CACHE_NAME = 'calc-v1';
 const ASSETS = [
-  '/',
-  '/index.html',
-  '/calculator.css',
-  '/calculator.js',
-  '/manifest.json'
+  './',
+  'index.html',
+  'calculator.css', // تأكد من وجود حرف o
+  'calculator.js',  // تأكد من وجود حرف o وليس e
+  'manifest.json'
 ];
 
 // تثبيت التطبيق وحفظ الملفات في الذاكرة المؤقتة
